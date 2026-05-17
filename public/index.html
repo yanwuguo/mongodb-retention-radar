@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MongoDB Retention Radar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div>
+          <p>Google Cloud Rapid Agent Hackathon · MongoDB MCP track</p>
+          <h1>MongoDB Retention Radar</h1>
+          <span>Agentic renewal-risk triage from customer, usage, support, and playbook collections.</span>
+        </div>
+        <button id="run">Find account at risk</button>
+      </section>
+
+      <section class="grid">
+        <aside class="panel">
+          <label>
+            <span>Focus</span>
+            <input id="focus" value="highest renewal risk" />
+          </label>
+          <article><span>Model</span><strong id="model">Gemini if configured</strong></article>
+          <article><span>MCP tools</span><strong>find · aggregate · insert</strong></article>
+          <article><span>Status</span><strong id="status">ready</strong></article>
+        </aside>
+
+        <section class="panel report">
+          <div class="head">
+            <h2 id="account">Run the agent</h2>
+            <strong id="risk">waiting</strong>
+          </div>
+          <p id="summary">The agent will pick the highest-risk customer and write back a playbook.</p>
+          <div id="brief" class="brief"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Recommended playbook</h2>
+          <ol id="playbook"></ol>
+        </section>
+
+        <section class="panel">
+          <h2>Write-back</h2>
+          <p id="write">No playbook written yet.</p>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

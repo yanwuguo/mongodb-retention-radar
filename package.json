@@ -1,0 +1,18 @@
+{
+  "name": "mongodb-retention-radar",
+  "version": "0.1.0",
+  "description": "Google Cloud Rapid Agent Hackathon project: Gemini-ready MongoDB MCP retention agent.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check public/app.js"
+  },
+  "keywords": [
+    "mongodb",
+    "mcp",
+    "gemini",
+    "google-cloud",
+    "customer-success"
+  ],
+  "license": "MIT"
+}
